@@ -1,18 +1,28 @@
-# Analysis of cervical muscle endurance in adults with nonspecific neck pain.
+# Cervical muscle endurance in adults with nonspecific neck pain
+# Statistical synthesis and sensitivity analysis script
 #
-# Run from the repository root:
-#   Rscript Cervical_Endurance_Analysis.R data
+# Requires base R only. Run from the repository root:
+#   Rscript Cervical_Endurance_Analysis.R
+# Or in RStudio:
+#   source("Cervical_Endurance_Analysis.R", encoding = "UTF-8")
+#   run_review()
+# Optional arguments: data directory, output folder.
 #
-# The script recalculates study effects and random-effects models from the
-# aggregate group data, correlation coefficients and model assignments in data/.
-# Outputs are saved in Cervical_Endurance_R_Results.
+# Inputs: group n, mean and SD (including strata), correlations and sample
+# sizes, and study-to-model assignments in the workbook. Stored estimates in
+# the workbook are used only for verification. The same report can appear in
+# multiple sensitivity analyses; model row counts should not be summed as
+# counts of independent studies.
 #
-# The analysis uses base R; no additional packages are required..
-#
-# Group contrasts are calculated as neck-pain minus pain-free control.
-# Timed-test mean differences are expressed in seconds; CCFT performance-index
-# contrasts are expressed in index points. Correlations are pooled separately
-# for Pearson and Spearman coefficients after Fisher-z transformation.
+# Models: REML random effects, modified Hartung-Knapp confidence intervals,
+# t prediction intervals, group MD and Hedges' g, and separate Fisher-z
+# analyses for Pearson and Spearman correlations. Negative group contrasts
+# indicate lower endurance with neck pain. MD uses seconds in timed tests
+# and index points in the exploratory CCFT performance-index models.
+
+# Rebuild within-study estimates from the extracted measurements.
+# The "Study effects" sheet supplies study membership, order, flags and labels;
+# its precomputed effects, variances, CIs and weights are not used as inputs.
 
 group_protocols <- function(model, study) {
   if (startsWith(model, "Head lift") || model == "Supine flexor head lift")
@@ -85,7 +95,7 @@ group_study_effect <- function(groups, model, kind, study) {
 }
 
 correlation_study_effect <- function(correlations, model_links, model, kind, study) {
-  indices <- which(correlations[["Report ID"]] == study & correlations[["Coefficient type"]] == kind)
+  indices <- which(correlations[["Study"]] == study & correlations[["Coefficient type"]] == kind)
   linked <- vapply(model_links[indices], function(models) model %in% models, logical(1))
   if (sum(linked) != 1L)
     stop("Expected one correlation for ", model, " / ", study, call. = FALSE)
@@ -113,7 +123,7 @@ build_inputs <- function(groups, correlations, membership) {
   groups <- extract_columns(groups, c("Report ID", "Protocol family", "Effect measure", measurements),
                             measurements)
   links <- "Analyses using this component"
-  correlations <- extract_columns(correlations, c("Report ID", "Coefficient type", "n", "Coefficient", links),
+  correlations <- extract_columns(correlations, c("Study", "Coefficient type", "n", "Coefficient", links),
                                    c("n", "Coefficient"))
   model_links <- strsplit(as.character(correlations[[links]]), " | ", fixed = TRUE)
   core <- "Core output flag (1 = selected)"
@@ -375,57 +385,96 @@ draw_funnel <- function(x, r, axis_label, path) {
   graphics::abline(v = r$estimate, col = "grey55")
   graphics::lines(r$estimate + c(-edge, 0, edge), c(height, 0, height), lty = 2, col = "grey45")
 }
-find_workbook <- function() {
+# Compare numeric outputs to the reference tables by stable model/report keys.
+# This is diagnostic: a deliberate change to extracted measurements should
+# change the new estimates, which will still be saved for inspection.
+check_reference <- function(observed, archived, table_name, keys, column_map,
+                            tolerance = 1e-8) {
+  make_key <- function(x, names) do.call(paste, c(as.list(x[names]), sep = "\r"))
+  known <- make_key(archived, unname(keys))
+  actual <- make_key(observed, names(keys))
+  if (anyDuplicated(known) || anyDuplicated(actual)) stop("Duplicate comparison keys in ", table_name)
+  index <- match(actual, known)
+  same_keys <- setequal(known, actual)
+  pieces <- lapply(names(column_map), function(name) {
+    reference <- archived[[column_map[[name]]]][index]
+    result <- observed[[name]]
+    valid <- !is.na(result) & !is.na(reference)
+    error <- abs(result[valid] - reference[valid])
+    agreed <- all(is.na(result) == is.na(reference)) &&
+      all(error <= tolerance * (1 + abs(reference[valid])))
+    data.frame(table = table_name, statistic = name, rows_checked = length(index),
+               max_absolute_error = if (length(error)) max(error) else NA_real_,
+               within_tolerance = same_keys && agreed)
+  })
+  do.call(rbind, pieces)
+}
+
+find_data_dir <- function() {
   if (dir.exists("data")) return("data")
   stop("The data/ directory was not found. Run this script from the repository root.",
        call. = FALSE)
 }
 
-run_review <- function(workbook = find_workbook(),
+run_review <- function(data_dir = find_data_dir(),
                        out_dir = "Cervical_Endurance_R_Results") {
-  if (!dir.exists(workbook)) stop("Data directory not found: ", workbook, call. = FALSE)
-  read_sheet <- function(sheet) {
-    filename <- switch(sheet,
-      "Study effects" = "Study_effects.csv",
-      "Group model inputs" = "Group_model_inputs.csv",
-      "Correlation model inputs" = "Correlation_model_inputs.csv",
-      "Bias overview" = "Bias_overview.csv",
-      stop("Unknown data table: ", sheet, call. = FALSE)
-    )
-    path <- file.path(workbook, filename)
+  if (!dir.exists(data_dir)) stop("Data directory not found: ", data_dir, call. = FALSE)
+  read_csv <- function(filename) {
+    path <- file.path(data_dir, filename)
     if (!file.exists(path)) stop("Required data file not found: ", path, call. = FALSE)
-    utils::read.csv(path, stringsAsFactors = FALSE, check.names = FALSE)
+    utils::read.csv(path, stringsAsFactors = FALSE, check.names = FALSE,
+                    fileEncoding = "UTF-8-BOM")
   }
-
-  membership <- read_sheet("Study effects")
-  groups <- read_sheet("Group model inputs")
-  correlations <- read_sheet("Correlation model inputs")
+  membership <- read_csv("Study_effects.csv")
+  groups <- read_csv("Group_model_inputs.csv")
+  correlations <- read_csv("Correlation_model_inputs.csv")
+  pooled_reference <- read_csv("Pooled_results_reference.csv")
+  loo_reference <- read_csv("Leave_one_out_reference.csv")
   inputs <- build_inputs(groups, correlations, membership)
   analysis <- run_models(inputs)
-
+  ci_cols <- c(estimate = "Estimate", low = "95% CI lower", high = "95% CI upper")
+  model_cols <- c(k = "Studies (k)", ci_cols, pi_low = "95% PI lower", pi_high = "95% PI upper",
+                  tau2 = "Tau²", i2 = "I² (%)", q = "Q", q_p = "Q p-value",
+                  analysis_scale_se = "SE on analysis scale", hk_scale = "H–K adjustment",
+                  egger_intercept = "Egger intercept", egger_se = "Egger SE", egger_p = "Egger p-value")
+  keys <- c(model = "Analysis", kind = "Effect measure")
+  validation <- rbind(
+    check_reference(analysis$results, pooled_reference, "Pooled results", keys,
+                    c(model_cols, primary = "Core output flag (1 = selected)")),
+    check_reference(analysis$effects, membership, "Study effects", c(keys, study = "Report ID"),
+                    c(yi = "Study effect on analysis scale", vi = "Sampling variance", ci_cols,
+                      weight_pct = "Random-effects weight (%)")),
+    check_reference(analysis$leave_one_out, loo_reference, "Leave one out",
+                    c(keys, omitted = "Omitted report"), model_cols)
+  )
   if (!dir.exists(out_dir) && !dir.create(out_dir, recursive = TRUE)) {
     stop("Cannot create output folder: ", out_dir)
   }
-  tables <- c(list(model_inputs = inputs), analysis)
+  tables <- c(list(model_inputs = inputs), analysis, list(validation = validation))
   for (name in names(tables)) {
     utils::write.csv(tables[[name]], file.path(out_dir, paste0(name, ".csv")),
                      row.names = FALSE, na = "", fileEncoding = "UTF-8")
   }
   write_review_figures(analysis, membership, file.path(out_dir, "figures"))
-  writeLines(c(paste("Data directory:", normalizePath(workbook)),
-               paste("Data files:", paste(basename(list.files(workbook, pattern = "\\.csv$", full.names = TRUE)), collapse = ", ")),
+  writeLines(c(paste("Data directory:", normalizePath(data_dir)),
+               paste("Data files:", paste(basename(list.files(data_dir, pattern = "\\.csv$", full.names = TRUE)), collapse = ", ")),
                capture.output(utils::sessionInfo())),
              file.path(out_dir, "session_info.txt"))
-
   message(nrow(analysis$results), " models, ", nrow(analysis$effects),
-          " study-effect entries and ", nrow(analysis$leave_one_out),
-          " leave-one-out estimates written to ", normalizePath(out_dir))
+          " study-effect entries and ", nrow(analysis$leave_one_out), " leave-one-out estimates.")
+  if (all(validation$within_tolerance)) {
+    message("All recalculated estimates match the archived reference tables within tolerance.")
+  } else {
+    warning("Recalculated outputs differ from the archived reference tables. See validation.csv.",
+            call. = FALSE)
+  }
+  message("Saved results in ", normalizePath(out_dir))
   invisible(tables)
 }
 
 if (sys.nframe() == 0L) {
   args <- commandArgs(trailingOnly = TRUE)
-  if (length(args) > 2L) stop("Usage: Rscript Cervical_Endurance_Analysis.R [workbook.xlsx] [output_folder]")
+  if (length(args) > 2L) stop("Usage: Rscript Cervical_Endurance_Analysis.R [data_directory] [output_folder]")
   if (length(args) == 2L) run_review(args[1], args[2])
   else if (length(args) == 1L) run_review(args[1])
   else run_review()
