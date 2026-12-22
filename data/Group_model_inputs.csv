@@ -1,56 +1,56 @@
-,Report ID,Protocol family,Effect measure,Effect scale or unit,Measurement or stratum,Pain n,Pain mean,Pain SD,Control n,Control mean,Control SD
-,FT008,headlift,MD,Seconds,Flexor endurance,25,40.2,24.5,25,57.52,28.7
-,FT009,headlift,MD,Seconds,Flexor endurance,19,29,14.6,20,33.9,24.4
-,FT014,headlift,MD,Seconds,Flexor endurance,25,42.16,11.57,25,54.72,4.449
-,FT015,headlift,MD,Seconds,Flexor endurance,30,37.71,21.89,30,64.5,41.55
-,FT025,headlift,MD,Seconds,Flexor endurance,38,34.04,15.53,30,38.21,20.27
-,FT032,headlift,MD,Seconds,Supine chin-tuck head-lift time,30,29,18.48,30,38.93,14.75
-,FT033,headlift,MD,Seconds,Supine chin-tuck head-lift time,20,24.1,12.8,20,38.95,26.4
-,FT040,headlift,MD,Seconds,Supine chin-tuck head-lift time,33,35.8,31.4,33,65.2,46.4
-,FT043,headlift,MD,Seconds,Supine chin-tuck head-lift time,33,34.09,37.1,30,38.93,28.9
-,FT045,headlift,MD,Seconds,Supine flexor head lift,46,23.6104347826,9.173993425,37,28.7,5.03
-,FT049,headlift,MD,Seconds,Supine flexor head lift,16,25.2,6.8,16,33.5,7.7
-,FT050,headlift,MD,Seconds,Supine flexor head lift,33,44.39,4.74,35,60.2,4.37
-,FT058,headlift,MD,Seconds,"Supine flexor head lift, women",61,28,25,56,37,11
-,FT058,headlift,MD,Seconds,"Supine flexor head lift, men",17,49,30,60,153,103
-,FT071,headlift,MD,Seconds,Cervical flexor head-lift endurance,30,21.83,20.07,30,95.7,39.85
-,FT073,headlift,MD,Seconds,Cervical flexor head-lift endurance,21,38.98,15.33,18,96.84,45.74
-,FT073,headlift,MD,Seconds,Cervical flexor head-lift endurance,22,42.5,28.54,11,79.42,43.94
-,FT008,prone2kg,MD,Seconds,Extensor endurance,25,165.64,119.5,25,269.76,100.6
-,FT009,prone2kg,MD,Seconds,Extensor endurance,19,143.8,105.6,20,229.9,109.1
-,FT014,prone2kg,MD,Seconds,Extensor endurance,25,83.2,26.67,25,156.8,17.92
-,FT017,prone2kg,MD,Seconds,Extensor endurance,38,73.58,12.08,38,154.92,8.97
-,FT037,prone2kg,MD,Seconds,Prone fixed 2-kg extensor endurance time,25,52.82,15.84,25,115.8,18.27
-,FT050,prone2kg,MD,Seconds,Prone extensor endurance,33,72.3,13.84,35,163.63,22.74
-,FT002,prone2_4kg,MD,Seconds,Extensor total endurance,30,162.2,197.12,30,285.76,188.16
-,FT013,prone2_4kg,MD,Seconds,Extensor endurance,42,109.19,70.65,88,140.75,86.79
-,FT021,prone2_4kg,MD,Seconds,Extensor endurance,30,255.3,116.15,30,356.73,181.46
-,FT058,prone2_4kg,MD,Seconds,"Prone 2-kg extensor endurance, women",61,118,117,56,507,386
-,FT058,prone2_4kg,MD,Seconds,"Prone 4-kg extensor endurance, men",17,86,81,60,417,310
-,FT008,prone2kg,g,Standard-deviation units,Extensor endurance,25,165.64,119.5,25,269.76,100.6
-,FT009,prone2kg,g,Standard-deviation units,Extensor endurance,19,143.8,105.6,20,229.9,109.1
-,FT014,prone2kg,g,Standard-deviation units,Extensor endurance,25,83.2,26.67,25,156.8,17.92
-,FT017,prone2kg,g,Standard-deviation units,Extensor endurance,38,73.58,12.08,38,154.92,8.97
-,FT037,prone2kg,g,Standard-deviation units,Prone fixed 2-kg extensor endurance time,25,52.82,15.84,25,115.8,18.27
-,FT050,prone2kg,g,Standard-deviation units,Prone extensor endurance,33,72.3,13.84,35,163.63,22.74
-,FT002,prone2_4kg,g,Standard-deviation units,Extensor total endurance,30,162.2,197.12,30,285.76,188.16
-,FT013,prone2_4kg,g,Standard-deviation units,Extensor endurance,42,109.19,70.65,88,140.75,86.79
-,FT021,prone2_4kg,g,Standard-deviation units,Extensor endurance,30,255.3,116.15,30,356.73,181.46
-,FT058,prone2_4kg,g,Standard-deviation units,"Prone 2-kg extensor endurance, women",61,118,117,56,507,386
-,FT058,prone2_4kg,g,Standard-deviation units,"Prone 4-kg extensor endurance, men",17,86,81,60,417,310
-,FT013,headlift,MD,Seconds,Flexor endurance,42,32.19,24.34,88,43.31,30.1
-,FT011,headlift,MD,Seconds,Flexor endurance (35-s ceiling),50,23.92,9.86,50,28.14,7.51
-,FT072,headlift,MD,Seconds,Cervical flexor head-lift endurance,20,73.3,4.85,20,68.35,9.39
-,FT042,headlift,MD,Seconds,Supine chin-tuck head-lift time,70,45.81,16.6,123,53.08,21.79
-,FT046,headlift,MD,Seconds,Supine flexor head lift,32,29,17.88,35,43.68,26.15
-,FT057,headlift,MD,Seconds,Supine flexor head lift,60,24.06,14.61,57,26.63,15.95
-,FT020,prone2kg,MD,Seconds,Extensor endurance,32,72,23.11,32,155.88,11.94
-,FT058,women2,MD,Seconds,"Prone 2-kg extensor endurance, women",61,118,117,56,507,386
-,FT046,prone2_4kg,MD,Seconds,Prone total extensor endurance,32,166.21,192.32,35,293.74,184.93
-,FT001,ccft_pi,MD,CCFT index points,Flexor performance index,19,37.5,23.8,19,61.3,22.2
-,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,121,64.75,30.45,46,60.29,32.74
-,FT075,ccft_pi,MD,CCFT index points,Craniocervical flexion endurance capacity at highest achieved stage,30,36.13,14.86,30,46.13,10.63
-,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,120,64.75,30.45,47,60.29,32.74
-,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,122,64.75,30.45,45,60.29,32.74
-,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,123,64.75,30.45,44,60.29,32.74
-,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,123,64.75,30.45,47,60.29,32.74
+index,Report ID,Protocol family,Effect measure,Effect scale or unit,Measurement or stratum,Pain n,Pain mean,Pain SD,Control n,Control mean,Control SD
+0,FT008,headlift,MD,Seconds,Flexor endurance,25,40.2,24.5,25,57.52,28.7
+1,FT009,headlift,MD,Seconds,Flexor endurance,19,29.0,14.6,20,33.9,24.4
+2,FT014,headlift,MD,Seconds,Flexor endurance,25,42.16,11.57,25,54.72,4.449
+3,FT015,headlift,MD,Seconds,Flexor endurance,30,37.71,21.89,30,64.5,41.55
+4,FT025,headlift,MD,Seconds,Flexor endurance,38,34.04,15.53,30,38.21,20.27
+5,FT032,headlift,MD,Seconds,Supine chin-tuck head-lift time,30,29.0,18.48,30,38.93,14.75
+6,FT033,headlift,MD,Seconds,Supine chin-tuck head-lift time,20,24.1,12.8,20,38.95,26.4
+7,FT040,headlift,MD,Seconds,Supine chin-tuck head-lift time,33,35.8,31.4,33,65.2,46.4
+8,FT043,headlift,MD,Seconds,Supine chin-tuck head-lift time,33,34.09,37.1,30,38.93,28.9
+9,FT045,headlift,MD,Seconds,Supine flexor head lift,46,23.6104347826087,9.17399342502047,37,28.7,5.03
+10,FT049,headlift,MD,Seconds,Supine flexor head lift,16,25.2,6.8,16,33.5,7.7
+11,FT050,headlift,MD,Seconds,Supine flexor head lift,33,44.39,4.74,35,60.2,4.37
+12,FT058,headlift,MD,Seconds,"Supine flexor head lift, women",61,28.0,25.0,56,37.0,11.0
+13,FT058,headlift,MD,Seconds,"Supine flexor head lift, men",17,49.0,30.0,60,153.0,103.0
+14,FT071,headlift,MD,Seconds,Cervical flexor head-lift endurance,30,21.83,20.07,30,95.7,39.85
+15,FT073,headlift,MD,Seconds,Cervical flexor head-lift endurance,21,38.98,15.33,18,96.84,45.74
+16,FT073,headlift,MD,Seconds,Cervical flexor head-lift endurance,22,42.5,28.54,11,79.42,43.94
+17,FT008,prone2kg,MD,Seconds,Extensor endurance,25,165.64,119.5,25,269.76,100.6
+18,FT009,prone2kg,MD,Seconds,Extensor endurance,19,143.8,105.6,20,229.9,109.1
+19,FT014,prone2kg,MD,Seconds,Extensor endurance,25,83.2,26.67,25,156.8,17.92
+20,FT017,prone2kg,MD,Seconds,Extensor endurance,38,73.58,12.08,38,154.92,8.97
+21,FT037,prone2kg,MD,Seconds,Prone fixed 2-kg extensor endurance time,25,52.82,15.84,25,115.8,18.27
+22,FT050,prone2kg,MD,Seconds,Prone extensor endurance,33,72.3,13.84,35,163.63,22.74
+23,FT002,prone2_4kg,MD,Seconds,Extensor total endurance,30,162.2,197.12,30,285.76,188.16
+24,FT013,prone2_4kg,MD,Seconds,Extensor endurance,42,109.19,70.65,88,140.75,86.79
+25,FT021,prone2_4kg,MD,Seconds,Extensor endurance,30,255.3,116.15,30,356.73,181.46
+26,FT058,prone2_4kg,MD,Seconds,"Prone 2-kg extensor endurance, women",61,118.0,117.0,56,507.0,386.0
+27,FT058,prone2_4kg,MD,Seconds,"Prone 4-kg extensor endurance, men",17,86.0,81.0,60,417.0,310.0
+28,FT008,prone2kg,g,Standard-deviation units,Extensor endurance,25,165.64,119.5,25,269.76,100.6
+29,FT009,prone2kg,g,Standard-deviation units,Extensor endurance,19,143.8,105.6,20,229.9,109.1
+30,FT014,prone2kg,g,Standard-deviation units,Extensor endurance,25,83.2,26.67,25,156.8,17.92
+31,FT017,prone2kg,g,Standard-deviation units,Extensor endurance,38,73.58,12.08,38,154.92,8.97
+32,FT037,prone2kg,g,Standard-deviation units,Prone fixed 2-kg extensor endurance time,25,52.82,15.84,25,115.8,18.27
+33,FT050,prone2kg,g,Standard-deviation units,Prone extensor endurance,33,72.3,13.84,35,163.63,22.74
+34,FT002,prone2_4kg,g,Standard-deviation units,Extensor total endurance,30,162.2,197.12,30,285.76,188.16
+35,FT013,prone2_4kg,g,Standard-deviation units,Extensor endurance,42,109.19,70.65,88,140.75,86.79
+36,FT021,prone2_4kg,g,Standard-deviation units,Extensor endurance,30,255.3,116.15,30,356.73,181.46
+37,FT058,prone2_4kg,g,Standard-deviation units,"Prone 2-kg extensor endurance, women",61,118.0,117.0,56,507.0,386.0
+38,FT058,prone2_4kg,g,Standard-deviation units,"Prone 4-kg extensor endurance, men",17,86.0,81.0,60,417.0,310.0
+39,FT013,headlift,MD,Seconds,Flexor endurance,42,32.19,24.34,88,43.31,30.1
+40,FT011,headlift,MD,Seconds,Flexor endurance (35-s ceiling),50,23.92,9.86,50,28.14,7.51
+41,FT072,headlift,MD,Seconds,Cervical flexor head-lift endurance,20,73.3,4.85,20,68.35,9.39
+42,FT042,headlift,MD,Seconds,Supine chin-tuck head-lift time,70,45.81,16.6,123,53.08,21.79
+43,FT046,headlift,MD,Seconds,Supine flexor head lift,32,29.0,17.88,35,43.68,26.15
+44,FT057,headlift,MD,Seconds,Supine flexor head lift,60,24.06,14.61,57,26.63,15.95
+45,FT020,prone2kg,MD,Seconds,Extensor endurance,32,72.0,23.11,32,155.88,11.94
+46,FT058,women2,MD,Seconds,"Prone 2-kg extensor endurance, women",61,118.0,117.0,56,507.0,386.0
+47,FT046,prone2_4kg,MD,Seconds,Prone total extensor endurance,32,166.21,192.32,35,293.74,184.93
+48,FT001,ccft_pi,MD,CCFT index points,Flexor performance index,19,37.5,23.8,19,61.3,22.2
+49,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,121,64.75,30.45,46,60.29,32.74
+50,FT075,ccft_pi,MD,CCFT index points,Craniocervical flexion endurance capacity at highest achieved stage,30,36.13,14.86,30,46.13,10.63
+51,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,120,64.75,30.45,47,60.29,32.74
+52,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,122,64.75,30.45,45,60.29,32.74
+53,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,123,64.75,30.45,44,60.29,32.74
+54,FT055,ccft_pi,MD,CCFT index points,CCFT performance index,123,64.75,30.45,47,60.29,32.74
