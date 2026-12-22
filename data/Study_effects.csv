@@ -1,328 +1,335 @@
-,Analysis,Effect measure,Effect scale or unit,Report ID,Core output flag (1 = selected),Study label
-,Supine flexor head lift,MD,Seconds,FT008,1,Rodrigues 2024
-,Supine flexor head lift,MD,Seconds,FT009,1,Shahidi 2012
-,Supine flexor head lift,MD,Seconds,FT014,1,Alahmari 2019
-,Supine flexor head lift,MD,Seconds,FT015,1,Amiri Arimi 2018
-,Supine flexor head lift,MD,Seconds,FT025,1,De Pauw 2018
-,Supine flexor head lift,MD,Seconds,FT032,1,Ghamkhar and Kahlaee 2017
-,Supine flexor head lift,MD,Seconds,FT033,1,Harris 2005
-,Supine flexor head lift,MD,Seconds,FT040,1,Martins 2018
-,Supine flexor head lift,MD,Seconds,FT043,1,Juul 2013
-,Supine flexor head lift,MD,Seconds,FT045,1,López-de-Uralde-Villanueva 2017
-,Supine flexor head lift,MD,Seconds,FT049,1,Şekeröz 2019
-,Supine flexor head lift,MD,Seconds,FT050,1,Reddy 2022
-,Supine flexor head lift,MD,Seconds,FT058,1,Peolsson 2007
-,Supine flexor head lift,MD,Seconds,FT071,1,Piper 2009
-,Supine flexor head lift,MD,Seconds,FT073,1,Kanda 2021
-,"Prone extension, fixed 2 kg",MD,Seconds,FT008,1,Rodrigues 2024
-,"Prone extension, fixed 2 kg",MD,Seconds,FT009,1,Shahidi 2012
-,"Prone extension, fixed 2 kg",MD,Seconds,FT014,1,Alahmari 2019
-,"Prone extension, fixed 2 kg",MD,Seconds,FT017,1,Kandakurti 2021
-,"Prone extension, fixed 2 kg",MD,Seconds,FT037,1,Guru 2013
-,"Prone extension, fixed 2 kg",MD,Seconds,FT050,1,Reddy 2022
-,"Prone extension, sex-specific load",MD,Seconds,FT002,1,Kahlaee 2017
-,"Prone extension, sex-specific load",MD,Seconds,FT013,1,Telci 2020
-,"Prone extension, sex-specific load",MD,Seconds,FT021,1,Ghamkhar 2020
-,"Prone extension, sex-specific load",MD,Seconds,FT058,1,Peolsson 2007
-,"Prone extension, all external loads",g,Standard-deviation units,FT008,1,Rodrigues 2024
-,"Prone extension, all external loads",g,Standard-deviation units,FT009,1,Shahidi 2012
-,"Prone extension, all external loads",g,Standard-deviation units,FT014,1,Alahmari 2019
-,"Prone extension, all external loads",g,Standard-deviation units,FT017,1,Kandakurti 2021
-,"Prone extension, all external loads",g,Standard-deviation units,FT037,1,Guru 2013
-,"Prone extension, all external loads",g,Standard-deviation units,FT050,1,Reddy 2022
-,"Prone extension, all external loads",g,Standard-deviation units,FT002,1,Kahlaee 2017
-,"Prone extension, all external loads",g,Standard-deviation units,FT013,1,Telci 2020
-,"Prone extension, all external loads",g,Standard-deviation units,FT021,1,Ghamkhar 2020
-,"Prone extension, all external loads",g,Standard-deviation units,FT058,1,Peolsson 2007
-,Head lift without pain-triggered Piper study,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift without pain-triggered Piper study,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift without pain-triggered Piper study,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift without pain-triggered Piper study,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift without pain-triggered Piper study,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift without pain-triggered Piper study,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift without pain-triggered Piper study,MD,Seconds,FT033,0,Harris 2005
-,Head lift without pain-triggered Piper study,MD,Seconds,FT040,0,Martins 2018
-,Head lift without pain-triggered Piper study,MD,Seconds,FT043,0,Juul 2013
-,Head lift without pain-triggered Piper study,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift without pain-triggered Piper study,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift without pain-triggered Piper study,MD,Seconds,FT050,0,Reddy 2022
-,Head lift without pain-triggered Piper study,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift without pain-triggered Piper study,MD,Seconds,FT073,0,Kanda 2021
-,Head lift without hypermobility study,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift without hypermobility study,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift without hypermobility study,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift without hypermobility study,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift without hypermobility study,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift without hypermobility study,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift without hypermobility study,MD,Seconds,FT033,0,Harris 2005
-,Head lift without hypermobility study,MD,Seconds,FT040,0,Martins 2018
-,Head lift without hypermobility study,MD,Seconds,FT043,0,Juul 2013
-,Head lift without hypermobility study,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift without hypermobility study,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift without hypermobility study,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift without hypermobility study,MD,Seconds,FT071,0,Piper 2009
-,Head lift without hypermobility study,MD,Seconds,FT073,0,Kanda 2021
-,Head lift without denominator conflict in FT014,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift without denominator conflict in FT014,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift without denominator conflict in FT014,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift without denominator conflict in FT014,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift without denominator conflict in FT014,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift without denominator conflict in FT014,MD,Seconds,FT033,0,Harris 2005
-,Head lift without denominator conflict in FT014,MD,Seconds,FT040,0,Martins 2018
-,Head lift without denominator conflict in FT014,MD,Seconds,FT043,0,Juul 2013
-,Head lift without denominator conflict in FT014,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift without denominator conflict in FT014,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift without denominator conflict in FT014,MD,Seconds,FT050,0,Reddy 2022
-,Head lift without denominator conflict in FT014,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift without denominator conflict in FT014,MD,Seconds,FT071,0,Piper 2009
-,Head lift without denominator conflict in FT014,MD,Seconds,FT073,0,Kanda 2021
-,Head lift with underdescribed FT013,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift with underdescribed FT013,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift with underdescribed FT013,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift with underdescribed FT013,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift with underdescribed FT013,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift with underdescribed FT013,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift with underdescribed FT013,MD,Seconds,FT033,0,Harris 2005
-,Head lift with underdescribed FT013,MD,Seconds,FT040,0,Martins 2018
-,Head lift with underdescribed FT013,MD,Seconds,FT043,0,Juul 2013
-,Head lift with underdescribed FT013,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift with underdescribed FT013,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift with underdescribed FT013,MD,Seconds,FT050,0,Reddy 2022
-,Head lift with underdescribed FT013,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift with underdescribed FT013,MD,Seconds,FT071,0,Piper 2009
-,Head lift with underdescribed FT013,MD,Seconds,FT073,0,Kanda 2021
-,Head lift with underdescribed FT013,MD,Seconds,FT013,0,Telci 2020
-,Head lift with 35-second ceiling,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift with 35-second ceiling,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift with 35-second ceiling,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift with 35-second ceiling,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift with 35-second ceiling,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift with 35-second ceiling,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift with 35-second ceiling,MD,Seconds,FT033,0,Harris 2005
-,Head lift with 35-second ceiling,MD,Seconds,FT040,0,Martins 2018
-,Head lift with 35-second ceiling,MD,Seconds,FT043,0,Juul 2013
-,Head lift with 35-second ceiling,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift with 35-second ceiling,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift with 35-second ceiling,MD,Seconds,FT050,0,Reddy 2022
-,Head lift with 35-second ceiling,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift with 35-second ceiling,MD,Seconds,FT071,0,Piper 2009
-,Head lift with 35-second ceiling,MD,Seconds,FT073,0,Kanda 2021
-,Head lift with 35-second ceiling,MD,Seconds,FT011,0,Qureshi 2026
-,Head lift with FT072 as printed,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift with FT072 as printed,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift with FT072 as printed,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift with FT072 as printed,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift with FT072 as printed,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift with FT072 as printed,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift with FT072 as printed,MD,Seconds,FT033,0,Harris 2005
-,Head lift with FT072 as printed,MD,Seconds,FT040,0,Martins 2018
-,Head lift with FT072 as printed,MD,Seconds,FT043,0,Juul 2013
-,Head lift with FT072 as printed,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift with FT072 as printed,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift with FT072 as printed,MD,Seconds,FT050,0,Reddy 2022
-,Head lift with FT072 as printed,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift with FT072 as printed,MD,Seconds,FT071,0,Piper 2009
-,Head lift with FT072 as printed,MD,Seconds,FT073,0,Kanda 2021
-,Head lift with FT072 as printed,MD,Seconds,FT072,0,Priya 2019
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT033,0,Harris 2005
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT040,0,Martins 2018
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT043,0,Juul 2013
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT050,0,Reddy 2022
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT071,0,Piper 2009
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT073,0,Kanda 2021
-,Head lift with reconstructed FT042 denominator,MD,Seconds,FT042,0,Wu 2024
-,Head lift substituting FT046 for FT032,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift substituting FT046 for FT032,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift substituting FT046 for FT032,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift substituting FT046 for FT032,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift substituting FT046 for FT032,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift substituting FT046 for FT032,MD,Seconds,FT033,0,Harris 2005
-,Head lift substituting FT046 for FT032,MD,Seconds,FT040,0,Martins 2018
-,Head lift substituting FT046 for FT032,MD,Seconds,FT043,0,Juul 2013
-,Head lift substituting FT046 for FT032,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift substituting FT046 for FT032,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift substituting FT046 for FT032,MD,Seconds,FT050,0,Reddy 2022
-,Head lift substituting FT046 for FT032,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift substituting FT046 for FT032,MD,Seconds,FT071,0,Piper 2009
-,Head lift substituting FT046 for FT032,MD,Seconds,FT073,0,Kanda 2021
-,Head lift substituting FT046 for FT032,MD,Seconds,FT046,0,Ghamkhar 2019
-,Head lift substituting FT057 for FT032,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift substituting FT057 for FT032,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift substituting FT057 for FT032,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift substituting FT057 for FT032,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift substituting FT057 for FT032,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift substituting FT057 for FT032,MD,Seconds,FT033,0,Harris 2005
-,Head lift substituting FT057 for FT032,MD,Seconds,FT040,0,Martins 2018
-,Head lift substituting FT057 for FT032,MD,Seconds,FT043,0,Juul 2013
-,Head lift substituting FT057 for FT032,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift substituting FT057 for FT032,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift substituting FT057 for FT032,MD,Seconds,FT050,0,Reddy 2022
-,Head lift substituting FT057 for FT032,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift substituting FT057 for FT032,MD,Seconds,FT071,0,Piper 2009
-,Head lift substituting FT057 for FT032,MD,Seconds,FT073,0,Kanda 2021
-,Head lift substituting FT057 for FT032,MD,Seconds,FT057,0,Ghamkhar 2018
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT008,0,Rodrigues 2024
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT009,0,Shahidi 2012
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT014,0,Alahmari 2019
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT015,0,Amiri Arimi 2018
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT025,0,De Pauw 2018
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT033,0,Harris 2005
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT040,0,Martins 2018
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT043,0,Juul 2013
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT049,0,Şekeröz 2019
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT050,0,Reddy 2022
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT058,0,Peolsson 2007
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT071,0,Piper 2009
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT073,0,Kanda 2021
-,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT057,0,Ghamkhar 2018
-,Head lift without sex-stratified historical controls,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift without sex-stratified historical controls,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift without sex-stratified historical controls,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift without sex-stratified historical controls,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift without sex-stratified historical controls,MD,Seconds,FT025,0,De Pauw 2018
-,Head lift without sex-stratified historical controls,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift without sex-stratified historical controls,MD,Seconds,FT033,0,Harris 2005
-,Head lift without sex-stratified historical controls,MD,Seconds,FT040,0,Martins 2018
-,Head lift without sex-stratified historical controls,MD,Seconds,FT043,0,Juul 2013
-,Head lift without sex-stratified historical controls,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift without sex-stratified historical controls,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift without sex-stratified historical controls,MD,Seconds,FT050,0,Reddy 2022
-,Head lift without sex-stratified historical controls,MD,Seconds,FT071,0,Piper 2009
-,Head lift without sex-stratified historical controls,MD,Seconds,FT073,0,Kanda 2021
-,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT008,0,Rodrigues 2024
-,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT040,0,Martins 2018
-,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT043,0,Juul 2013
-,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT073,0,Kanda 2021
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT008,0,Rodrigues 2024
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT009,0,Shahidi 2012
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT014,0,Alahmari 2019
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT015,0,Amiri Arimi 2018
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT033,0,Harris 2005
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT040,0,Martins 2018
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT043,0,Juul 2013
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT049,0,Şekeröz 2019
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT050,0,Reddy 2022
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT058,0,Peolsson 2007
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT071,0,Piper 2009
-,Head lift without FT025 nominal group sizes,MD,Seconds,FT073,0,Kanda 2021
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT014,0,Alahmari 2019
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT015,0,Amiri Arimi 2018
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT025,0,De Pauw 2018
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT032,0,Ghamkhar and Kahlaee 2017
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT043,0,Juul 2013
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT045,0,López-de-Uralde-Villanueva 2017
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT049,0,Şekeröz 2019
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT050,0,Reddy 2022
-,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT058,0,Peolsson 2007
-,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT014,0,Alahmari 2019
-,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT017,0,Kandakurti 2021
-,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT050,0,Reddy 2022
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT008,0,Rodrigues 2024
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT009,0,Shahidi 2012
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT014,0,Alahmari 2019
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT020,0,Reddy 2021
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT037,0,Guru 2013
-,Fixed load substituting FT020 for FT017,MD,Seconds,FT050,0,Reddy 2022
-,Fixed load without FT037 reporting conflict,MD,Seconds,FT008,0,Rodrigues 2024
-,Fixed load without FT037 reporting conflict,MD,Seconds,FT009,0,Shahidi 2012
-,Fixed load without FT037 reporting conflict,MD,Seconds,FT014,0,Alahmari 2019
-,Fixed load without FT037 reporting conflict,MD,Seconds,FT017,0,Kandakurti 2021
-,Fixed load without FT037 reporting conflict,MD,Seconds,FT050,0,Reddy 2022
-,Fixed load without hypermobility cohort,MD,Seconds,FT008,0,Rodrigues 2024
-,Fixed load without hypermobility cohort,MD,Seconds,FT009,0,Shahidi 2012
-,Fixed load without hypermobility cohort,MD,Seconds,FT014,0,Alahmari 2019
-,Fixed load without hypermobility cohort,MD,Seconds,FT017,0,Kandakurti 2021
-,Fixed load without hypermobility cohort,MD,Seconds,FT037,0,Guru 2013
-,Fixed load without FT014 denominator conflict,MD,Seconds,FT008,0,Rodrigues 2024
-,Fixed load without FT014 denominator conflict,MD,Seconds,FT009,0,Shahidi 2012
-,Fixed load without FT014 denominator conflict,MD,Seconds,FT017,0,Kandakurti 2021
-,Fixed load without FT014 denominator conflict,MD,Seconds,FT037,0,Guru 2013
-,Fixed load without FT014 denominator conflict,MD,Seconds,FT050,0,Reddy 2022
-,Fixed load including FT058 women only,MD,Seconds,FT008,0,Rodrigues 2024
-,Fixed load including FT058 women only,MD,Seconds,FT009,0,Shahidi 2012
-,Fixed load including FT058 women only,MD,Seconds,FT014,0,Alahmari 2019
-,Fixed load including FT058 women only,MD,Seconds,FT017,0,Kandakurti 2021
-,Fixed load including FT058 women only,MD,Seconds,FT037,0,Guru 2013
-,Fixed load including FT058 women only,MD,Seconds,FT050,0,Reddy 2022
-,Fixed load including FT058 women only,MD,Seconds,FT058,0,Peolsson 2007
-,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT046,0,Ghamkhar 2019
-,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT013,0,Telci 2020
-,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT021,0,Ghamkhar 2020
-,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT058,0,Peolsson 2007
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT008,0,Rodrigues 2024
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT009,0,Shahidi 2012
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT014,0,Alahmari 2019
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT037,0,Guru 2013
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT002,0,Kahlaee 2017
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT013,0,Telci 2020
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT021,0,Ghamkhar 2020
-,All external loads without FT017 and FT050,g,Standard-deviation units,FT058,0,Peolsson 2007
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT008,0,Rodrigues 2024
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT009,0,Shahidi 2012
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT014,0,Alahmari 2019
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT017,0,Kandakurti 2021
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT037,0,Guru 2013
-,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT050,0,Reddy 2022
-,"All external loads, sex-specific load only",g,Standard-deviation units,FT002,0,Kahlaee 2017
-,"All external loads, sex-specific load only",g,Standard-deviation units,FT013,0,Telci 2020
-,"All external loads, sex-specific load only",g,Standard-deviation units,FT021,0,Ghamkhar 2020
-,"All external loads, sex-specific load only",g,Standard-deviation units,FT058,0,Peolsson 2007
-,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT016,1,Pardos-Aguilella (2023)
-,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT024,1,Wint (2022)
-,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT040,1,Martins (2018)
-,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT057,1,Ghamkhar (2018)
-,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT016,0,Pardos-Aguilella (2023)
-,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT024,0,Wint (2022)
-,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT040,0,Martins (2018)
-,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT016,1,Pardos-Aguilella (2023)
-,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT024,1,Wint (2022)
-,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT040,1,Martins (2018)
-,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT041,1,Grondin (2022)
-,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT057,1,Ghamkhar (2018)
-,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT016,0,Pardos-Aguilella (2023)
-,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT024,0,Wint (2022)
-,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT040,0,Martins (2018)
-,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT041,0,Grondin (2022)
-,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT047,1,Kim (2024)
-,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT064,1,Desai & Ansari (2022)
-,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT066,1,Subbarayalu & Ameer (2017)
-,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT047,0,Kim (2024)
-,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT064,0,Desai & Ansari (2022)
-,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT066,0,Subbarayalu & Ameer (2017)
-,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT015,0,Amiri Arimi (2018)
-,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT027,0,Edmondston (2011)
-,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT071,0,Piper (2009)
-,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT076,0,Büyükturan (2026)
-,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT015,0,Amiri Arimi (2018)
-,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT054,0,Elvan (2024)
-,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT071,0,Piper (2009)
-,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT076,0,Büyükturan (2026)
-,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT001,0,Kawasaki 2024 (FT001)
-,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT055,0,Faidullah 2026 (FT055)
-,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT075,0,Parmar 2019 (FT075)
-,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT001,0,Kawasaki 2024 (FT001)
-,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT055,0,Faidullah 2026 (FT055)
-,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT075,0,Parmar 2019 (FT075)
-,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT001,0,Kawasaki 2024 (FT001)
-,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT055,0,Faidullah 2026 (FT055)
-,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT075,0,Parmar 2019 (FT075)
-,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT001,0,Kawasaki 2024 (FT001)
-,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT055,0,Faidullah 2026 (FT055)
-,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT075,0,Parmar 2019 (FT075)
-,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT001,0,Kawasaki 2024 (FT001)
-,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT055,0,Faidullah 2026 (FT055)
-,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT075,0,Parmar 2019 (FT075)
+index,Analysis,Effect measure,Effect scale or unit,Report ID,Study effect on analysis scale,Sampling variance,Core output flag (1 = selected),Study label,Estimate,95% CI lower,95% CI upper,Random-effects weight (%)
+0,Supine flexor head lift,MD,Seconds,FT008,-17.32,56.9576,1,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.27648642329155
+1,Supine flexor head lift,MD,Seconds,FT009,-4.9,40.986947368421,1,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.57880219216504
+2,Supine flexor head lift,MD,Seconds,FT014,-12.56,6.14634004,1,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.35124862371429
+3,Supine flexor head lift,MD,Seconds,FT015,-26.79,73.5191533333333,1,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.99099608713426
+4,Supine flexor head lift,MD,Seconds,FT025,-4.17,20.042629122807,1,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.02238249433331
+5,Supine flexor head lift,MD,Seconds,FT032,-9.93,18.6357633333333,1,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,7.05433226729427
+6,Supine flexor head lift,MD,Seconds,FT033,-14.85,43.04,1,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.53831779730606
+7,Supine flexor head lift,MD,Seconds,FT040,-29.4,95.1187878787879,1,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.65549730086726
+8,Supine flexor head lift,MD,Seconds,FT043,-4.84,69.5497272727273,1,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.05702910221685
+9,Supine flexor head lift,MD,Seconds,FT045,-5.0895652173913,2.513420181202,1,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.44236631044459
+10,Supine flexor head lift,MD,Seconds,FT049,-8.3,6.595625,1,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.34013484501043
+11,Supine flexor head lift,MD,Seconds,FT050,-15.81,1.22646207792208,1,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.47518886170105
+12,Supine flexor head lift,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,1,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.21449530220511
+13,Supine flexor head lift,MD,Seconds,FT071,-73.87,66.3609133333333,1,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.11114013179197
+14,Supine flexor head lift,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,1,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.89158226052397
+15,"Prone extension, fixed 2 kg",MD,Seconds,FT008,-104.12,976.0244,1,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,2.93493849344583
+16,"Prone extension, fixed 2 kg",MD,Seconds,FT009,-86.1,1182.05418421053,1,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,2.46822236917923
+17,"Prone extension, fixed 2 kg",MD,Seconds,FT014,-73.6,41.296612,1,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,20.6503039113288
+18,"Prone extension, fixed 2 kg",MD,Seconds,FT017,-81.34,5.95756052631579,1,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,26.7561247660984
+19,"Prone extension, fixed 2 kg",MD,Seconds,FT037,-62.98,23.38794,1,Guru 2013,-62.98,-72.4585973862626,-53.5014026137374,23.3507124678729
+20,"Prone extension, fixed 2 kg",MD,Seconds,FT050,-91.33,20.578914978355,1,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,23.8396979920749
+21,"Prone extension, sex-specific load",MD,Seconds,FT002,-123.56,2475.34933333333,1,Kahlaee 2017,-123.56,-221.073858147612,-26.0461418523877,23.6570059953449
+22,"Prone extension, sex-specific load",MD,Seconds,FT013,-31.56,204.440030357143,1,Telci 2020,-31.56,-59.5840603396157,-3.53593966038431,26.4456578591379
+23,"Prone extension, sex-specific load",MD,Seconds,FT021,-101.43,1547.28513666667,1,Ghamkhar 2020,-101.43,-178.526252414609,-24.3337475853912,24.7223962435484
+24,"Prone extension, sex-specific load",MD,Seconds,FT058,-354.658790519484,1176.84236734987,1,Peolsson 2007,-354.658790519484,-421.895621889075,-287.421959149894,25.1749399019689
+25,"Prone extension, all external loads",g,Standard-deviation units,FT008,-0.927827462504929,0.0889673312518576,1,Rodrigues 2024,-0.927827462504929,-1.51243360290295,-0.343221322106914,10.1064296845892
+26,"Prone extension, all external loads",g,Standard-deviation units,FT009,-0.785212193270189,0.110963446358992,1,Shahidi 2012,-0.785212193270189,-1.43809925072375,-0.132325135816627,10.0645162246761
+27,"Prone extension, all external loads",g,Standard-deviation units,FT014,-3.1884822497557,0.185900198510491,1,Alahmari 2019,-3.1884822497557,-4.03354316906088,-2.34342133045052,9.9242980098377
+28,"Prone extension, all external loads",g,Standard-deviation units,FT017,-7.56748280432876,0.439569389716365,1,Kandakurti 2021,-7.56748280432876,-8.86693950211945,-6.26802610653808,9.47733594696951
+29,"Prone extension, all external loads",g,Standard-deviation units,FT037,-3.62551805073693,0.216920636835618,1,Guru 2013,-3.62551805073693,-4.53836617269521,-2.71266992877864,9.86739084827811
+30,"Prone extension, all external loads",g,Standard-deviation units,FT050,-4.76347429732148,0.230773605702052,1,Reddy 2022,-4.76347429732148,-5.70501946522769,-3.82192912941527,9.84218776344426
+31,"Prone extension, all external loads",g,Standard-deviation units,FT002,-0.632896581353982,0.0701197535864042,1,Kahlaee 2017,-0.632896581353982,-1.15189768532139,-0.113895477386572,10.1426223377731
+32,"Prone extension, all external loads",g,Standard-deviation units,FT013,-0.382772512269122,0.0357454835956164,1,Telci 2020,-0.382772512269122,-0.753332633245946,-0.0122123912922993,10.2093025044801
+33,"Prone extension, all external loads",g,Standard-deviation units,FT021,-0.657134619449939,0.070389303805284,1,Ghamkhar 2020,-0.657134619449939,-1.17713232327691,-0.137136915622963,10.1421028984521
+34,"Prone extension, all external loads",g,Standard-deviation units,FT058,-1.31360926802766,0.0283241874240529,1,Peolsson 2007,-1.31360926802766,-1.64346711562132,-0.983751420434,10.2238137814999
+35,Head lift without pain-triggered Piper study,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.32903162664504
+36,Head lift without pain-triggered Piper study,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.19703065216865
+37,Head lift without pain-triggered Piper study,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,9.61274342488374
+38,Head lift without pain-triggered Piper study,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,4.65316303265894
+39,Head lift without pain-triggered Piper study,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.88031794389531
+40,Head lift without pain-triggered Piper study,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,8.02677219374951
+41,Head lift without pain-triggered Piper study,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.06993451107116
+42,Head lift without pain-triggered Piper study,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,3.99272939963496
+43,Head lift without pain-triggered Piper study,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,4.79904286198307
+44,Head lift without pain-triggered Piper study,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,10.1989107294745
+45,Head lift without pain-triggered Piper study,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,9.54490039056791
+46,Head lift without pain-triggered Piper study,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,10.4240860655221
+47,Head lift without pain-triggered Piper study,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,8.82726501800107
+48,Head lift without pain-triggered Piper study,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,4.44407214974407
+49,Head lift without hypermobility study,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.81821261924047
+50,Head lift without hypermobility study,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,7.11782959587735
+51,Head lift without hypermobility study,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.87252744775338
+52,Head lift without hypermobility study,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,6.5330370257121
+53,Head lift without hypermobility study,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.55310588965997
+54,Head lift without hypermobility study,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,7.58426012449907
+55,Head lift without hypermobility study,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,7.07784668146329
+56,Head lift without hypermobility study,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,6.19510022631079
+57,Head lift without hypermobility study,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.59919149565388
+58,Head lift without hypermobility study,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.96053867657172
+59,Head lift without hypermobility study,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.86177809111034
+60,Head lift without hypermobility study,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.74003868505088
+61,Head lift without hypermobility study,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.65331471289687
+62,Head lift without hypermobility study,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,6.43321872819993
+63,Head lift without denominator conflict in FT014,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.80688383591287
+64,Head lift without denominator conflict in FT014,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,7.10859257685947
+65,Head lift without denominator conflict in FT014,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,6.51992141104537
+66,Head lift without denominator conflict in FT014,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.54729973001906
+67,Head lift without denominator conflict in FT014,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,7.57871734714781
+68,Head lift without denominator conflict in FT014,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,7.06831780945887
+69,Head lift without denominator conflict in FT014,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,6.1801246278262
+70,Head lift without denominator conflict in FT014,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.58647266414385
+71,Head lift without denominator conflict in FT014,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.95836524876633
+72,Head lift without denominator conflict in FT014,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.85868665625699
+73,Head lift without denominator conflict in FT014,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.99031632671451
+74,Head lift without denominator conflict in FT014,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.73584862679027
+75,Head lift without denominator conflict in FT014,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.64092846401455
+76,Head lift without denominator conflict in FT014,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,6.41952467504387
+77,Head lift with underdescribed FT013,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.83915777655151
+78,Head lift with underdescribed FT013,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.14141237797945
+79,Head lift with underdescribed FT013,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,6.92320781670368
+80,Head lift with underdescribed FT013,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.5556171002035
+81,Head lift with underdescribed FT013,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.58867693975248
+82,Head lift with underdescribed FT013,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,6.62106691730295
+83,Head lift with underdescribed FT013,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.10081592852799
+84,Head lift with underdescribed FT013,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.22473393200998
+85,Head lift with underdescribed FT013,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,5.62103675299536
+86,Head lift with underdescribed FT013,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.01634126373773
+87,Head lift with underdescribed FT013,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,6.9118614697014
+88,Head lift with underdescribed FT013,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.04993761973093
+89,Head lift with underdescribed FT013,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,6.78379334180366
+90,Head lift with underdescribed FT013,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,5.67471788527837
+91,Head lift with underdescribed FT013,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.45731023877622
+92,Head lift with underdescribed FT013,MD,Seconds,FT013,-11.12,24.4011777056277,0,Telci 2020,-11.12,-20.8017415444025,-1.43825845559755,6.49031263894481
+93,Head lift with 35-second ceiling,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.82597381443784
+94,Head lift with 35-second ceiling,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.11709100919441
+95,Head lift with 35-second ceiling,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,6.86549140849979
+96,Head lift with 35-second ceiling,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.55197491717859
+97,Head lift with 35-second ceiling,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.54605680412743
+98,Head lift with 35-second ceiling,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,6.57703773739113
+99,Head lift with 35-second ceiling,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.07804821517365
+100,Head lift with 35-second ceiling,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.23111192119165
+101,Head lift with 35-second ceiling,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,5.61527112126466
+102,Head lift with 35-second ceiling,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,6.95420841337188
+103,Head lift with 35-second ceiling,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,6.85467676487517
+104,Head lift with 35-second ceiling,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,6.9861888327631
+105,Head lift with 35-second ceiling,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,6.73251434395638
+106,Head lift with 35-second ceiling,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,5.66717481229357
+107,Head lift with 35-second ceiling,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.45677073627106
+108,Head lift with 35-second ceiling,MD,Seconds,FT011,-4.22,3.072394,0,Qureshi 2026,-4.22,-7.65547304340286,-0.784526956597139,6.94040914800968
+109,Head lift with FT072 as printed,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.86636610175097
+110,Head lift with FT072 as printed,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.13564774072632
+111,Head lift with FT072 as printed,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,6.81843487553384
+112,Head lift with FT072 as printed,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.6109990160093
+113,Head lift with FT072 as printed,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.52865913192634
+114,Head lift with FT072 as printed,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,6.55687073618532
+115,Head lift with FT072 as printed,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.09965455899838
+116,Head lift with FT072 as printed,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.30955989297408
+117,Head lift with FT072 as printed,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,5.67015756791057
+118,Head lift with FT072 as printed,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,6.89848252442801
+119,Head lift with FT072 as printed,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,6.80866423595859
+120,Head lift with FT072 as printed,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,6.9272920410819
+121,Head lift with FT072 as printed,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,6.69810124902476
+122,Head lift with FT072 as printed,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,5.71859354161489
+123,Head lift with FT072 as printed,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.52182902155638
+124,Head lift with FT072 as printed,MD,Seconds,FT072,4.95,5.58473,0,Priya 2019,4.95,0.318206576314626,9.58179342368538,6.83068776432036
+125,Head lift with reconstructed FT042 denominator,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.82342396488375
+126,Head lift with reconstructed FT042 denominator,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.12035106969621
+127,Head lift with reconstructed FT042 denominator,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,6.88634090377725
+128,Head lift with reconstructed FT042 denominator,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.54448259000041
+129,Head lift with reconstructed FT042 denominator,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.55893024989656
+130,Head lift with reconstructed FT042 denominator,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,6.59065415487579
+131,Head lift with reconstructed FT042 denominator,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.08049560906819
+132,Head lift with reconstructed FT042 denominator,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.21847799602612
+133,Head lift with reconstructed FT042 denominator,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,5.60887533878898
+134,Head lift with reconstructed FT042 denominator,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,6.97739725048566
+135,Head lift with reconstructed FT042 denominator,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,6.87524478745902
+136,Head lift with reconstructed FT042 denominator,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.01023420127064
+137,Head lift with reconstructed FT042 denominator,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,6.74995855567301
+138,Head lift with reconstructed FT042 denominator,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,5.66169846978674
+139,Head lift with reconstructed FT042 denominator,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.44768018258014
+140,Head lift with reconstructed FT042 denominator,MD,Seconds,FT042,-7.27,7.79676736353078,0,Wu 2024,-7.27,-12.7427470946076,-1.79725290539245,6.84575467573152
+141,Head lift substituting FT046 for FT032,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.28657074132119
+142,Head lift substituting FT046 for FT032,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.59306415718912
+143,Head lift substituting FT046 for FT032,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.37774699391402
+144,Head lift substituting FT046 for FT032,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.99745022957835
+145,Head lift substituting FT046 for FT032,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.04339639496882
+146,Head lift substituting FT046 for FT032,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.55200040058836
+147,Head lift substituting FT046 for FT032,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.65807574323384
+148,Head lift substituting FT046 for FT032,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.06429572052363
+149,Head lift substituting FT046 for FT032,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.47045646241251
+150,Head lift substituting FT046 for FT032,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.36644120839001
+151,Head lift substituting FT046 for FT032,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.50386009150612
+152,Head lift substituting FT046 for FT032,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.23866348947799
+153,Head lift substituting FT046 for FT032,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.11908472309207
+154,Head lift substituting FT046 for FT032,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.89684402521986
+155,Head lift substituting FT046 for FT032,MD,Seconds,FT046,-14.68,29.5282357142857,0,Ghamkhar 2019,-14.68,-25.3304225993234,-4.02957740067662,6.83204961858413
+156,Head lift substituting FT057 for FT032,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.28053905666457
+157,Head lift substituting FT057 for FT032,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.56953255082648
+158,Head lift substituting FT057 for FT032,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.30257706369859
+159,Head lift substituting FT057 for FT032,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,6.00653559109749
+160,Head lift substituting FT057 for FT032,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.99142361508371
+161,Head lift substituting FT057 for FT032,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.53090104224809
+162,Head lift substituting FT057 for FT032,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.68316907524226
+163,Head lift substituting FT057 for FT032,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.0700065329222
+164,Head lift substituting FT057 for FT032,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.38854267687904
+165,Head lift substituting FT057 for FT032,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.29208444884582
+166,Head lift substituting FT057 for FT032,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.41948342974476
+167,Head lift substituting FT057 for FT032,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.17335736287404
+168,Head lift substituting FT057 for FT032,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.12197548229958
+169,Head lift substituting FT057 for FT032,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.91087112493227
+170,Head lift substituting FT057 for FT032,MD,Seconds,FT057,-2.57,8.02073675438597,0,Ghamkhar 2018,-2.57,-8.12079543431404,2.98079543431404,7.25900094664113
+171,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,5.8384487784929
+172,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,6.12663893225376
+173,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,6.86598461909986
+174,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,5.56689950955432
+175,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,6.55068385664348
+176,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,6.58128139472614
+177,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,6.08800807873543
+178,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,5.24852812374253
+179,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,5.62965614940027
+180,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,6.95348253855602
+181,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,6.85531647361279
+182,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,6.98501594533725
+183,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,6.73477705682378
+184,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,5.68110558614963
+185,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,5.4724770862706
+186,"Head lift including FT057, separate recruitment windows",MD,Seconds,FT057,-2.57,8.02073675438597,0,Ghamkhar 2018,-2.57,-8.12079543431404,2.98079543431404,6.82169587060128
+187,Head lift without sex-stratified historical controls,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.79875021337128
+188,Head lift without sex-stratified historical controls,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,7.09934361131501
+189,Head lift without sex-stratified historical controls,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.85718898661683
+190,Head lift without sex-stratified historical controls,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,6.51278930156456
+191,Head lift without sex-stratified historical controls,MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,7.53631495480738
+192,Head lift without sex-stratified historical controls,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,7.56760308040746
+193,Head lift without sex-stratified historical controls,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,7.05922142630334
+194,Head lift without sex-stratified historical controls,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,6.17410361942577
+195,Head lift without sex-stratified historical controls,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.57911343915494
+196,Head lift without sex-stratified historical controls,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.94563146958408
+197,Head lift without sex-stratified historical controls,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.84638787771222
+198,Head lift without sex-stratified historical controls,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,7.97744163695403
+199,Head lift without sex-stratified historical controls,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.63338108655767
+200,Head lift without sex-stratified historical controls,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,6.41272929622543
+201,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,20.0400178702274
+202,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,18.0805855635864
+203,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,19.3481326574421
+204,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,23.7051541878283
+205,"Head lift, affirmative JBI confounding measurement and analysis domains",MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,18.8261097209158
+206,Head lift without FT025 nominal group sizes,MD,Seconds,FT008,-17.32,56.9576,0,Rodrigues 2024,-17.32,-32.1118989627961,-2.52810103720392,6.76491915016019
+207,Head lift without FT025 nominal group sizes,MD,Seconds,FT009,-4.9,40.986947368421,0,Shahidi 2012,-4.9,-17.4478950625891,7.64789506258906,7.07996718066191
+208,Head lift without FT025 nominal group sizes,MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,7.88060637623675
+209,Head lift without FT025 nominal group sizes,MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,6.46652198907116
+210,Head lift without FT025 nominal group sizes,MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,7.57358828771374
+211,Head lift without FT025 nominal group sizes,MD,Seconds,FT033,-14.85,43.04,0,Harris 2005,-14.85,-27.7083197830306,-1.99168021696944,7.03783338750083
+212,Head lift without FT025 nominal group sizes,MD,Seconds,FT040,-29.4,95.1187878787879,0,Martins 2018,-29.4,-48.5153055615311,-10.2846944384689,6.11475393424291
+213,Head lift without FT025 nominal group sizes,MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,6.53561677962644
+214,Head lift without FT025 nominal group sizes,MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,7.97464079261007
+215,Head lift without FT025 nominal group sizes,MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,7.8691309575629
+216,Head lift without FT025 nominal group sizes,MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,8.00849296840478
+217,Head lift without FT025 nominal group sizes,MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,7.73931408732889
+218,Head lift without FT025 nominal group sizes,MD,Seconds,FT071,-73.87,66.3609133333333,0,Piper 2009,-73.87,-89.836299379432,-57.903700620568,6.5922024605261
+219,Head lift without FT025 nominal group sizes,MD,Seconds,FT073,-50.0115564675242,79.6630102692845,0,Kanda 2021,-50.0115564675242,-67.5050459273772,-32.5180670076712,6.36241164835337
+220,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT014,-12.56,6.14634004,0,Alahmari 2019,-12.56,-17.4191061072633,-7.7008938927367,14.2256193382014
+221,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT015,-26.79,73.5191533333333,0,Amiri Arimi 2018,-26.79,-43.5953800927649,-9.98461990723515,3.58089835286103
+222,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT025,-4.17,20.042629122807,0,De Pauw 2018,-4.17,-12.9445617801522,4.60456178015221,8.81861414119247
+223,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT032,-9.93,18.6357633333333,0,Ghamkhar and Kahlaee 2017,-9.93,-18.3909997894576,-1.4690002105424,9.17153849308826
+224,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT043,-4.84,69.5497272727273,0,Juul 2013,-4.84,-21.1854095485151,11.5054095485151,3.74604872439504
+225,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT045,-5.0895652173913,2.513420181202,0,López-de-Uralde-Villanueva 2017,-5.0895652173913,-8.19684700782954,-1.98228342695307,16.9411619208745
+226,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT049,-8.3,6.595625,0,Şekeröz 2019,-8.3,-13.3335694923425,-3.26643050765755,13.9490998963625
+227,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT050,-15.81,1.22646207792208,0,Reddy 2022,-15.81,-17.9805767822127,-13.6394232177874,18.1698612957898
+228,"Head lift, confirmed adults and explicit nonspecific pain",MD,Seconds,FT058,-13.8670581861778,11.7709978029447,0,Peolsson 2007,-13.8670581861778,-20.5914766248603,-7.14263974749537,11.397157837235
+229,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,24.5823627961676
+230,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT017,-81.34,5.95756052631579,0,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,42.696846157177
+231,"Fixed load, confirmed adults and explicit nonspecific pain",MD,Seconds,FT050,-91.33,20.578914978355,0,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,32.7207910466554
+232,Fixed load substituting FT020 for FT017,MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,3.19912656219106
+233,Fixed load substituting FT020 for FT017,MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,2.69421284840875
+234,Fixed load substituting FT020 for FT017,MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,21.3613755353417
+235,Fixed load substituting FT020 for FT017,MD,Seconds,FT020,-83.88,21.144865625,0,Reddy 2021,-83.88,-92.8926095315146,-74.8673904684854,24.3405514722777
+236,Fixed load substituting FT020 for FT017,MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.4585973862626,-53.5014026137374,23.9684698404541
+237,Fixed load substituting FT020 for FT017,MD,Seconds,FT050,-91.33,20.578914978355,0,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,24.4362637413267
+238,Fixed load without FT037 reporting conflict,MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,1.80498484138858
+239,Fixed load without FT037 reporting conflict,MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,1.50007025124114
+240,Fixed load without FT037 reporting conflict,MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,23.1981891342515
+241,Fixed load without FT037 reporting conflict,MD,Seconds,FT017,-81.34,5.95756052631579,0,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,42.0330894676089
+242,Fixed load without FT037 reporting conflict,MD,Seconds,FT050,-91.33,20.578914978355,0,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,31.4636663055099
+243,Fixed load without hypermobility cohort,MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,2.79205847714353
+244,Fixed load without hypermobility cohort,MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,2.33302649870518
+245,Fixed load without hypermobility cohort,MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,26.0075376843083
+246,Fixed load without hypermobility cohort,MD,Seconds,FT017,-81.34,5.95756052631579,0,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,37.9315920961437
+247,Fixed load without hypermobility cohort,MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.4585973862626,-53.5014026137374,30.9357852436993
+248,Fixed load without FT014 denominator conflict,MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,4.65068658664088
+249,Fixed load without FT014 denominator conflict,MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,3.93488998587853
+250,Fixed load without FT014 denominator conflict,MD,Seconds,FT017,-81.34,5.95756052631579,0,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,32.4095542033471
+251,Fixed load without FT014 denominator conflict,MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.4585973862626,-53.5014026137374,29.2703617237154
+252,Fixed load without FT014 denominator conflict,MD,Seconds,FT050,-91.33,20.578914978355,0,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,29.7345075004181
+253,Fixed load including FT058 women only,MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.351997685791,-42.8880023142092,13.8051421790801
+254,Fixed load including FT058 women only,MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.485550917641,-18.7144490823595,13.5240996522247
+255,Fixed load including FT058 women only,MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.1952068038672,-61.0047931961328,15.2421716454643
+256,Fixed load including FT058 women only,MD,Seconds,FT017,-81.34,5.95756052631579,0,Kandakurti 2021,-81.34,-86.1239025317866,-76.5560974682133,15.3023934672216
+257,Fixed load including FT058 women only,MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.4585973862626,-53.5014026137374,15.2726307316364
+258,Fixed load including FT058 women only,MD,Seconds,FT050,-91.33,20.578914978355,0,Reddy 2022,-91.33,-100.221178463169,-82.4388215368312,15.2774193722804
+259,Fixed load including FT058 women only,MD,Seconds,FT058,-389.0,2885.05269320843,0,Peolsson 2007,-389.0,-494.274931092321,-283.725068907679,11.5761429520925
+260,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT046,-127.53,2132.96048285714,0,Ghamkhar 2019,-127.53,-218.048947525165,-37.011052474835,23.9409539730154
+261,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT013,-31.56,204.440030357143,0,Telci 2020,-31.56,-59.5840603396157,-3.53593966038431,26.3539405592663
+262,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT021,-101.43,1547.28513666667,0,Ghamkhar 2020,-101.43,-178.526252414609,-24.3337475853912,24.625701788582
+263,Sex-specific load substituting FT046 for FT002,MD,Seconds,FT058,-354.658790519484,1176.84236734987,0,Peolsson 2007,-354.658790519484,-421.895621889075,-287.421959149894,25.0794036791363
+264,All external loads without FT017 and FT050,g,Standard-deviation units,FT008,-0.927827462504929,0.0889673312518576,0,Rodrigues 2024,-0.927827462504929,-1.51243360290295,-0.343221322106914,12.5812090001008
+265,All external loads without FT017 and FT050,g,Standard-deviation units,FT009,-0.785212193270189,0.110963446358992,0,Shahidi 2012,-0.785212193270189,-1.43809925072375,-0.132325135816627,12.38886420019
+266,All external loads without FT017 and FT050,g,Standard-deviation units,FT014,-3.1884822497557,0.185900198510491,0,Alahmari 2019,-3.1884822497557,-4.03354316906088,-2.34342133045052,11.7755431060069
+267,All external loads without FT017 and FT050,g,Standard-deviation units,FT037,-3.62551805073693,0.216920636835618,0,Guru 2013,-3.62551805073693,-4.53836617269521,-2.71266992877864,11.5390707868011
+268,All external loads without FT017 and FT050,g,Standard-deviation units,FT002,-0.632896581353982,0.0701197535864042,0,Kahlaee 2017,-0.632896581353982,-1.15189768532139,-0.113895477386572,12.7508368684328
+269,All external loads without FT017 and FT050,g,Standard-deviation units,FT013,-0.382772512269122,0.0357454835956164,0,Telci 2020,-0.382772512269122,-0.753332633245946,-0.0122123912922993,13.072279970327
+270,All external loads without FT017 and FT050,g,Standard-deviation units,FT021,-0.657134619449939,0.070389303805284,0,Ghamkhar 2020,-0.657134619449939,-1.17713232327691,-0.137136915622963,12.7483786870209
+271,All external loads without FT017 and FT050,g,Standard-deviation units,FT058,-1.31360926802766,0.0283241874240529,0,Peolsson 2007,-1.31360926802766,-1.64346711562132,-0.983751420434,13.1438173811205
+272,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT008,-0.927827462504929,0.0889673312518576,0,Rodrigues 2024,-0.927827462504929,-1.51243360290295,-0.343221322106914,16.9931791315065
+273,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT009,-0.785212193270189,0.110963446358992,0,Shahidi 2012,-0.785212193270189,-1.43809925072375,-0.132325135816627,16.9329675108618
+274,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT014,-3.1884822497557,0.185900198510491,0,Alahmari 2019,-3.1884822497557,-4.03354316906088,-2.34342133045052,16.731002320458
+275,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT017,-7.56748280432876,0.439569389716365,0,Kandakurti 2021,-7.56748280432876,-8.86693950211945,-6.26802610653808,16.0816981212477
+276,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT037,-3.62551805073693,0.216920636835618,0,Guru 2013,-3.62551805073693,-4.53836617269521,-2.71266992877864,16.6488008718485
+277,"All external loads, fixed 2 kg only",g,Standard-deviation units,FT050,-4.76347429732148,0.230773605702052,0,Reddy 2022,-4.76347429732148,-5.70501946522769,-3.82192912941527,16.6123520440775
+278,"All external loads, sex-specific load only",g,Standard-deviation units,FT002,-0.632896581353982,0.0701197535864042,0,Kahlaee 2017,-0.632896581353982,-1.15189768532139,-0.113895477386572,22.5374158448372
+279,"All external loads, sex-specific load only",g,Standard-deviation units,FT013,-0.382772512269122,0.0357454835956164,0,Telci 2020,-0.382772512269122,-0.753332633245946,-0.0122123912922993,26.8916232564739
+280,"All external loads, sex-specific load only",g,Standard-deviation units,FT021,-0.657134619449939,0.070389303805284,0,Ghamkhar 2020,-0.657134619449939,-1.17713232327691,-0.137136915622963,22.5088365606393
+281,"All external loads, sex-specific load only",g,Standard-deviation units,FT058,-1.31360926802766,0.0283241874240529,0,Peolsson 2007,-1.31360926802766,-1.64346711562132,-0.983751420434,28.0621243380495
+282,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT016 Pardos-Aguilella (2023),-0.151140435936467,0.0128006329113924,1,"Head-lift time and pain intensity, Spearman",-0.15,-0.356517438344761,0.0704925449068955,37.4328822414703
+283,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT024 Wint (2022),-0.051345073091477,0.0227571782954545,1,"Head-lift time and pain intensity, Spearman",-0.0513,-0.333725726367026,0.239576664686212,21.0555358914663
+284,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT040 Martins (2018),0.0400213538367682,0.0333599999999999,1,"Head-lift time and pain intensity, Spearman",0.04,-0.30766170598211,0.378239204471174,14.3634467742339
+285,"Head-lift time and pain intensity, Spearman",spearman,Spearman rho,FT057 Ghamkhar (2018),-0.110446915790097,0.01765,1,"Head-lift time and pain intensity, Spearman",-0.11,-0.354721516377817,0.148827118441845,27.1481350928295
+286,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT016 Pardos-Aguilella (2023),-0.151140435936467,0.0128006329113924,0,"Head-lift time and pain intensity, Spearman without FT057",-0.15,-0.356517438344761,0.0704925449068955,51.3821880732472
+287,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT024 Wint (2022),-0.051345073091477,0.0227571782954545,0,"Head-lift time and pain intensity, Spearman without FT057",-0.0513,-0.333725726367026,0.239576664686212,28.9018488659086
+288,"Head-lift time and pain intensity, Spearman without FT057",spearman,Spearman rho,FT040 Martins (2018),0.0400213538367682,0.0333599999999999,0,"Head-lift time and pain intensity, Spearman without FT057",0.04,-0.30766170598211,0.378239204471174,19.7159630608442
+289,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT016 Pardos-Aguilella (2023),-0.400059650056057,0.0135721518987341,1,"Head-lift time and NDI, Spearman",-0.38,-0.556945802612411,-0.170056330598023,31.758902893093
+290,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT024 Wint (2022),-0.100335347731076,0.022840909090909,1,"Head-lift time and NDI, Spearman",-0.0999999999999999,-0.376992119631362,0.193410802480196,19.7411683355893
+291,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT040 Martins (2018),-0.192337169219545,0.033935,1,"Head-lift time and NDI, Spearman",-0.19,-0.503057417874742,0.16713387298724,13.5871800877462
+292,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT041 Grondin (2022),-0.0932695190307009,0.0456511136363636,1,"Head-lift time and NDI, Spearman",-0.0929999999999999,-0.471531432627323,0.314470434366321,10.2219811597725
+293,"Head-lift time and NDI, Spearman",spearman,Spearman rho,FT057 Ghamkhar (2018),-0.21317134656486,0.0179307017543859,1,"Head-lift time and NDI, Spearman",-0.21,-0.442730126386034,0.0492388978163625,24.690767523799
+294,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT016 Pardos-Aguilella (2023),-0.400059650056057,0.0135721518987341,0,"Head-lift time and NDI, Spearman without FT057",-0.38,-0.556945802612411,-0.170056330598023,38.3207691805291
+295,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT024 Wint (2022),-0.100335347731076,0.022840909090909,0,"Head-lift time and NDI, Spearman without FT057",-0.0999999999999999,-0.376992119631362,0.193410802480196,26.7301582140405
+296,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT040 Martins (2018),-0.192337169219545,0.033935,0,"Head-lift time and NDI, Spearman without FT057",-0.19,-0.503057417874742,0.16713387298724,19.6252613815834
+297,"Head-lift time and NDI, Spearman without FT057",spearman,Spearman rho,FT041 Grondin (2022),-0.0932695190307009,0.0456511136363636,0,"Head-lift time and NDI, Spearman without FT057",-0.0929999999999999,-0.471531432627323,0.314470434366321,15.323811223847
+298,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT047 Kim (2024),-0.367724780125317,0.0212765957446808,1,"CCFT performance index and pain intensity, Pearson",-0.352,-0.574098470694494,-0.0816524584556942,34.0802487886766
+299,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT064 Desai & Ansari (2022),-1.26340457072101,0.0588235294117647,1,"CCFT performance index and pain intensity, Pearson",-0.852,-0.940083323045335,-0.657299244365545,31.0208053599513
+300,"CCFT performance index and pain intensity, Pearson",pearson,Pearson r,FT066 Subbarayalu & Ameer (2017),-0.0200026673068495,0.0123456790123456,1,"CCFT performance index and pain intensity, Pearson",-0.0199999999999999,-0.233394410582603,0.195232320715351,34.8989458513721
+301,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT047 Kim (2024),-0.280102560511944,0.0212765957446808,0,"CCFT performance index and neck disability, mixed instruments",-0.273,-0.512410215953299,0.0057875048099718,33.8373687786589
+302,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT064 Desai & Ansari (2022),-1.61571414546966,0.0588235294117647,0,"CCFT performance index and neck disability, mixed instruments",-0.924,-0.969927783905895,-0.81453294383091,31.8022509619911
+303,"CCFT performance index and neck disability, mixed instruments",pearson,Pearson r,FT066 Subbarayalu & Ameer (2017),-0.216311830263323,0.0123456790123456,0,"CCFT performance index and neck disability, mixed instruments",-0.213,-0.408730045915431,0.0014619447551509,34.3603802593499
+304,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT015 Amiri Arimi (2018),-0.331647108705132,0.037037037037037,0,"Head-lift time and pain intensity, Pearson with FT027",-0.32,-0.609950389722827,0.0455166635535052,14.9171270718232
+305,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT027 Edmondston (2011),-0.181982688600706,0.1,0,"Head-lift time and pain intensity, Pearson with FT027",-0.18,-0.665029441460418,0.411829458150801,5.52486187845304
+306,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT071 Piper (2009),-0.423648930193602,0.037037037037037,0,"Head-lift time and pain intensity, Pearson with FT027",-0.4,-0.664508446084015,-0.0464202994881328,14.9171270718232
+307,"Head-lift time and pain intensity, Pearson with FT027",pearson,Pearson r,FT076 Büyükturan (2026),-0.181982688600706,0.0085470085470085,0,"Head-lift time and pain intensity, Pearson with FT027",-0.18,-0.348013234608259,-0.0007839539703122,64.6408839779005
+308,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT015 Amiri Arimi (2018),-0.331647108705132,0.037037037037037,0,"Head-lift time and pain intensity, Pearson with FT054",-0.32,-0.609950389722827,0.0455166635535052,21.9017088062883
+309,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT054 Elvan (2024),-0.846049502314283,0.0169491525423729,0,"Head-lift time and pain intensity, Pearson with FT054",-0.689,-0.800935055413743,-0.53053103843852,26.7378977441137
+310,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT071 Piper (2009),-0.423648930193602,0.037037037037037,0,"Head-lift time and pain intensity, Pearson with FT054",-0.4,-0.664508446084015,-0.0464202994881328,21.9017088062883
+311,"Head-lift time and pain intensity, Pearson with FT054",pearson,Pearson r,FT076 Büyükturan (2026),-0.181982688600706,0.0085470085470085,0,"Head-lift time and pain intensity, Pearson with FT054",-0.18,-0.348013234608259,-0.0007839539703122,29.4586846433098
+312,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT001,-23.8,55.7515789473684,0,Kawasaki 2024 (FT001),-23.8,-38.4344591534841,-9.16554084651594,29.1917577567663
+313,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT055,4.46,30.9651697089472,0,Faidullah 2026 (FT055),4.46,-6.44648542440349,15.3664854244035,33.2943228862393
+314,"CCFT performance index, exploratory reconstructed FT055 counts",MD,CCFT index points,FT075,-10.0,11.1272166666667,0,Parmar 2019 (FT075),-10.0,-16.5379465135424,-3.46205348645759,37.5139193569944
+315,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT001,-23.8,55.7515789473684,0,Kawasaki 2024 (FT001),-23.8,-38.4344591534841,-9.16554084651594,29.1754901050677
+316,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT055,4.46,30.5332321808511,0,Faidullah 2026 (FT055),4.46,-6.37015023374247,15.2901502337425,33.3494366359939
+317,"CCFT performance index, FT055 complete counts 120 and 47",MD,CCFT index points,FT075,-10.0,11.1272166666667,0,Parmar 2019 (FT075),-10.0,-16.5379465135424,-3.46205348645759,37.4750732589384
+318,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT001,-23.8,55.7515789473684,0,Kawasaki 2024 (FT001),-23.8,-38.4344591534841,-9.16554084651594,29.2088669460561
+319,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT055,4.46,31.4201893806922,0,Faidullah 2026 (FT055),4.46,-6.52632621235779,15.4463262123578,33.2362261374136
+320,"CCFT performance index, FT055 complete counts 122 and 45",MD,CCFT index points,FT075,-10.0,11.1272166666667,0,Parmar 2019 (FT075),-10.0,-16.5379465135424,-3.46205348645759,37.5549069165303
+321,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT001,-23.8,55.7515789473684,0,Kawasaki 2024 (FT001),-23.8,-38.4344591534841,-9.16554084651594,29.2268684609476
+322,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT055,4.46,31.8997680709534,0,Faidullah 2026 (FT055),4.46,-6.6098529996681,15.5298529996681,33.174951761561
+323,"CCFT performance index, FT055 complete counts 123 and 44",MD,CCFT index points,FT075,-10.0,11.1272166666667,0,Parmar 2019 (FT075),-10.0,-16.5379465135424,-3.46205348645759,37.5981797774914
+324,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT001,-23.8,55.7515789473684,0,Kawasaki 2024 (FT001),-23.8,-38.4344591534841,-9.16554084651594,29.1683844788303
+325,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT055,4.46,30.3447763881681,0,Faidullah 2026 (FT055),4.46,-6.33667582723124,15.2566758272312,33.3734719934589
+326,"CCFT performance index, FT055 nominal enrolled counts",MD,CCFT index points,FT075,-10.0,11.1272166666667,0,Parmar 2019 (FT075),-10.0,-16.5379465135424,-3.46205348645759,37.4581435277108
+327,"Fixed load without Kandakurti/Reddy cluster (FT017, FT050)",MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.3531228587927,-42.88687714120731,2.819860774776352
+328,"Fixed load without Kandakurti/Reddy cluster (FT017, FT050)",MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.4867891657049,-18.71321083429504,2.340022289733818
+329,"Fixed load without Kandakurti/Reddy cluster (FT017, FT050)",MD,Seconds,FT014,-73.6,41.296612,0,Alahmari 2019,-73.6,-86.19543824800074,-61.00456175199925,40.46607742831963
+330,"Fixed load without Kandakurti/Reddy cluster (FT017, FT050)",MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.45877156091441,-53.50122843908558,54.3740395071702
+331,"Fixed load without King Khalid University/Reddy cluster (FT014, FT017, FT050)",MD,Seconds,FT008,-104.12,976.0244,0,Rodrigues 2024,-104.12,-165.3531228587927,-42.88687714120731,12.54233105318796
+332,"Fixed load without King Khalid University/Reddy cluster (FT014, FT017, FT050)",MD,Seconds,FT009,-86.1,1182.05418421053,0,Shahidi 2012,-86.1,-153.4867891657049,-18.71321083429504,10.62035958807956
+333,"Fixed load without King Khalid University/Reddy cluster (FT014, FT017, FT050)",MD,Seconds,FT037,-62.98,23.38794,0,Guru 2013,-62.98,-72.45877156091441,-53.50122843908558,76.83730935873247
